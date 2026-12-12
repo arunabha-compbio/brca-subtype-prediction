@@ -68,6 +68,6 @@ pip install -r requirements.txt
 jupyter notebook BRCA_ML_Subtype_Prediction.ipynb
 ```
 
-Arunabha Pal
-\Bsc. Microbiology,
-\St. Xavier's College (Autonomous), Kolkata
+Arunabha Pal \
+Bsc. Microbiology, \
+St. Xavier's College (Autonomous), Kolkata
