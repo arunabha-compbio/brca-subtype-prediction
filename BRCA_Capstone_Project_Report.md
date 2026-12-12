@@ -2,7 +2,7 @@
 ## Capstone Research Report & Defense Guide (B.Tech / 4th Year Thesis)
 
 **Author:** Arunabha  
-**Academic Degree:** B.Tech (Bioinformatics / Computational Biology & Data Science)  
+**Academic Degree:** Bsc. Microbiology
 **Project Track:** AI & Machine Learning in Computational Oncology  
 **Dataset:** Real **TCGA-BRCA** RNA-Seq Cohort (`HiSeqV2`, 20,530 genes) & Clinical PAM50 Labels (`BRCA_clinicalMatrix`, UCSC Xena Hub)  
 **Target:** 4 Intrinsic Molecular Subtypes (*LumA, LumB, Her2, Basal*)  
