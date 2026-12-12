@@ -69,5 +69,5 @@ jupyter notebook BRCA_ML_Subtype_Prediction.ipynb
 ```
 
 Arunabha Pal
--Bsc. Microbiology,
--St. Xavier's College (Autonomous), Kolkata
+\Bsc. Microbiology,
+\St. Xavier's College (Autonomous), Kolkata
